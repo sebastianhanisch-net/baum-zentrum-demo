@@ -1,0 +1,1035 @@
+{
+ "version": 1,
+ "aufzaehlung": {
+  "3": {
+   "n": 3,
+   "baeume": 3,
+   "ohne_gemeinsam": 0,
+   "mz_ungleich": 0,
+   "zwei_zentren": 0
+  },
+  "4": {
+   "n": 4,
+   "baeume": 16,
+   "ohne_gemeinsam": 0,
+   "mz_ungleich": 0,
+   "zwei_zentren": 12
+  },
+  "5": {
+   "n": 5,
+   "baeume": 125,
+   "ohne_gemeinsam": 0,
+   "mz_ungleich": 0,
+   "zwei_zentren": 60
+  },
+  "6": {
+   "n": 6,
+   "baeume": 1296,
+   "ohne_gemeinsam": 0,
+   "mz_ungleich": 0,
+   "zwei_zentren": 570
+  },
+  "7": {
+   "n": 7,
+   "baeume": 16807,
+   "ohne_gemeinsam": 840,
+   "mz_ungleich": 0,
+   "zwei_zentren": 8190
+  }
+ },
+ "anteile": [
+  {
+   "modell": "Gleichverteilt",
+   "n": 10,
+   "baeume": 10000,
+   "seed": 20340451,
+   "lmax": 1,
+   "wmax": 1,
+   "ohne_gemeinsam": 568,
+   "anteil": 0.0568,
+   "anteil_se": 0.0023146006134968514,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 0.0568,
+   "abstand_se": 0.002314716352208002,
+   "abstand_median": 0,
+   "abstand_q90": 0,
+   "abstand_max": 1,
+   "durchmesser_mittel": 6.2936,
+   "durchmesser_se": 0.010441781796260066,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 0
+   }
+  },
+  {
+   "modell": "Gleichverteilt",
+   "n": 100,
+   "baeume": 5000,
+   "seed": 21053161,
+   "lmax": 1,
+   "wmax": 1,
+   "ohne_gemeinsam": 3487,
+   "anteil": 0.6974,
+   "anteil_se": 0.006496664374892703,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 1.4844,
+   "abstand_se": 0.020410650330878383,
+   "abstand_median": 1,
+   "abstand_q90": 4,
+   "abstand_max": 9,
+   "durchmesser_mittel": 28.4056,
+   "durchmesser_se": 0.06464993156013504,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 29
+   }
+  },
+  {
+   "modell": "Gleichverteilt",
+   "n": 1000,
+   "baeume": 1000,
+   "seed": 28180261,
+   "lmax": 1,
+   "wmax": 1,
+   "ohne_gemeinsam": 909,
+   "anteil": 0.909,
+   "anteil_se": 0.009094998625618366,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 5.755,
+   "abstand_se": 0.15398924536371913,
+   "abstand_median": 5,
+   "abstand_q90": 13,
+   "abstand_max": 32,
+   "durchmesser_mittel": 99.838,
+   "durchmesser_se": 0.5016546754625271,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 43
+   }
+  },
+  {
+   "modell": "Gleichverteilt",
+   "n": 3000,
+   "baeume": 300,
+   "seed": 44018261,
+   "lmax": 1,
+   "wmax": 1,
+   "ohne_gemeinsam": 290,
+   "anteil": 0.9666666666666667,
+   "anteil_se": 0.010363754503432016,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 11.16,
+   "abstand_se": 0.49119697724749806,
+   "abstand_median": 10,
+   "abstand_q90": 22,
+   "abstand_max": 46,
+   "durchmesser_mittel": 176.61666666666667,
+   "durchmesser_se": 1.5980440827384346,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 48
+   }
+  },
+  {
+   "modell": "Rekursiv",
+   "n": 10,
+   "baeume": 10000,
+   "seed": 20440454,
+   "lmax": 1,
+   "wmax": 1,
+   "ohne_gemeinsam": 522,
+   "anteil": 0.0522,
+   "anteil_se": 0.0022243012385915716,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 0.0522,
+   "abstand_se": 0.002224412461995326,
+   "abstand_median": 0,
+   "abstand_q90": 0,
+   "abstand_max": 1,
+   "durchmesser_mittel": 5.4215,
+   "durchmesser_se": 0.00902396355222134,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 1
+   }
+  },
+  {
+   "modell": "Rekursiv",
+   "n": 100,
+   "baeume": 5000,
+   "seed": 21153164,
+   "lmax": 1,
+   "wmax": 1,
+   "ohne_gemeinsam": 1712,
+   "anteil": 0.3424,
+   "anteil_se": 0.006710622027800404,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 0.382,
+   "abstand_se": 0.007996748689181096,
+   "abstand_median": 0,
+   "abstand_q90": 1,
+   "abstand_max": 3,
+   "durchmesser_mittel": 14.5596,
+   "durchmesser_se": 0.02371417382933847,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 22
+   }
+  },
+  {
+   "modell": "Rekursiv",
+   "n": 1000,
+   "baeume": 1000,
+   "seed": 28280264,
+   "lmax": 1,
+   "wmax": 1,
+   "ohne_gemeinsam": 456,
+   "anteil": 0.456,
+   "anteil_se": 0.015750047618975634,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 0.557,
+   "abstand_se": 0.021753717480564656,
+   "abstand_median": 0,
+   "abstand_q90": 1,
+   "abstand_max": 3,
+   "durchmesser_mittel": 25.165,
+   "durchmesser_se": 0.06255948120539914,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 22
+   }
+  },
+  {
+   "modell": "Rekursiv",
+   "n": 3000,
+   "baeume": 300,
+   "seed": 44118264,
+   "lmax": 1,
+   "wmax": 1,
+   "ohne_gemeinsam": 127,
+   "anteil": 0.42333333333333334,
+   "anteil_se": 0.028526141357371502,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 0.5,
+   "abstand_se": 0.037627523785991136,
+   "abstand_median": 0,
+   "abstand_q90": 1,
+   "abstand_max": 3,
+   "durchmesser_mittel": 30.35,
+   "durchmesser_se": 0.13514309687594794,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 24
+   }
+  },
+  {
+   "modell": "Pfadnah",
+   "n": 10,
+   "baeume": 10000,
+   "seed": 20540457,
+   "lmax": 1,
+   "wmax": 1,
+   "ohne_gemeinsam": 43,
+   "anteil": 0.0043,
+   "anteil_se": 0.0006543324842921984,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 0.0043,
+   "abstand_se": 0.0006543652033703643,
+   "abstand_median": 0,
+   "abstand_q90": 0,
+   "abstand_max": 1,
+   "durchmesser_mittel": 8.4376,
+   "durchmesser_se": 0.008474538676563939,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 0
+   }
+  },
+  {
+   "modell": "Pfadnah",
+   "n": 100,
+   "baeume": 5000,
+   "seed": 21253167,
+   "lmax": 1,
+   "wmax": 1,
+   "ohne_gemeinsam": 4239,
+   "anteil": 0.8478,
+   "anteil_se": 0.005080062204343565,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 3.6086,
+   "abstand_se": 0.04389654416144696,
+   "abstand_median": 3,
+   "abstand_q90": 8,
+   "abstand_max": 16,
+   "durchmesser_mittel": 56.0192,
+   "durchmesser_se": 0.15199521960034226,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 44
+   }
+  },
+  {
+   "modell": "Pfadnah",
+   "n": 1000,
+   "baeume": 1000,
+   "seed": 28380267,
+   "lmax": 1,
+   "wmax": 1,
+   "ohne_gemeinsam": 941,
+   "anteil": 0.941,
+   "anteil_se": 0.007451107300260817,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 9.385,
+   "abstand_se": 0.25887408288739683,
+   "abstand_median": 7,
+   "abstand_q90": 20,
+   "abstand_max": 48,
+   "durchmesser_mittel": 162.978,
+   "durchmesser_se": 0.8183796559429256,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 49
+   }
+  },
+  {
+   "modell": "Pfadnah",
+   "n": 3000,
+   "baeume": 300,
+   "seed": 44218267,
+   "lmax": 1,
+   "wmax": 1,
+   "ohne_gemeinsam": 282,
+   "anteil": 0.94,
+   "anteil_se": 0.013711309200802093,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 10.973333333333333,
+   "abstand_se": 0.5570845700021878,
+   "abstand_median": 9,
+   "abstand_q90": 24,
+   "abstand_max": 74,
+   "durchmesser_mittel": 228.77333333333334,
+   "durchmesser_se": 1.873438663689636,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 49
+   }
+  },
+  {
+   "modell": "Sternnah",
+   "n": 10,
+   "baeume": 10000,
+   "seed": 20640460,
+   "lmax": 1,
+   "wmax": 1,
+   "ohne_gemeinsam": 216,
+   "anteil": 0.0216,
+   "anteil_se": 0.0014537345012071497,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 0.0216,
+   "abstand_se": 0.0014538071933841688,
+   "abstand_median": 0,
+   "abstand_q90": 0,
+   "abstand_max": 1,
+   "durchmesser_mittel": 2.5909,
+   "durchmesser_se": 0.006894814924802893,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 1
+   }
+  },
+  {
+   "modell": "Sternnah",
+   "n": 100,
+   "baeume": 5000,
+   "seed": 21353170,
+   "lmax": 1,
+   "wmax": 1,
+   "ohne_gemeinsam": 152,
+   "anteil": 0.0304,
+   "anteil_se": 0.002427996705104848,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 0.0306,
+   "abstand_se": 0.0024523317039416245,
+   "abstand_median": 0,
+   "abstand_q90": 0,
+   "abstand_max": 2,
+   "durchmesser_mittel": 4.7124,
+   "durchmesser_se": 0.011622575654861128,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 3
+   }
+  },
+  {
+   "modell": "Sternnah",
+   "n": 1000,
+   "baeume": 1000,
+   "seed": 28480270,
+   "lmax": 1,
+   "wmax": 1,
+   "ohne_gemeinsam": 28,
+   "anteil": 0.028,
+   "anteil_se": 0.005216895628628198,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 0.028,
+   "abstand_se": 0.00521950603441008,
+   "abstand_median": 0,
+   "abstand_q90": 0,
+   "abstand_max": 1,
+   "durchmesser_mittel": 6.794,
+   "durchmesser_se": 0.0288512806716859,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 2
+   }
+  },
+  {
+   "modell": "Sternnah",
+   "n": 3000,
+   "baeume": 300,
+   "seed": 44318270,
+   "lmax": 1,
+   "wmax": 1,
+   "ohne_gemeinsam": 9,
+   "anteil": 0.03,
+   "anteil_se": 0.009848857801796104,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 0.03,
+   "abstand_se": 0.009865313716031492,
+   "abstand_median": 0,
+   "abstand_q90": 0,
+   "abstand_max": 1,
+   "durchmesser_mittel": 7.8933333333333335,
+   "durchmesser_se": 0.05092091346119035,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 1
+   }
+  },
+  {
+   "modell": "Gleichverteilt",
+   "n": 100,
+   "baeume": 5000,
+   "seed": 21053314,
+   "lmax": 10,
+   "wmax": 1,
+   "ohne_gemeinsam": 3919,
+   "anteil": 0.7838,
+   "anteil_se": 0.005821641692856062,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 1.8066,
+   "abstand_se": 0.022542868588199615,
+   "abstand_median": 1,
+   "abstand_q90": 4,
+   "abstand_max": 10,
+   "durchmesser_mittel": 160.8842,
+   "durchmesser_se": 0.39527950522313937,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 39
+   }
+  },
+  {
+   "modell": "Gleichverteilt",
+   "n": 100,
+   "baeume": 5000,
+   "seed": 21053440,
+   "lmax": 1,
+   "wmax": 10,
+   "ohne_gemeinsam": 3483,
+   "anteil": 0.6966,
+   "anteil_se": 0.006501514285149268,
+   "mz_ungleich": 1438,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 1.4742,
+   "abstand_se": 0.02021357439242114,
+   "abstand_median": 1,
+   "abstand_q90": 3,
+   "abstand_max": 8,
+   "durchmesser_mittel": 28.3834,
+   "durchmesser_se": 0.06546982623796649,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 38
+   }
+  },
+  {
+   "modell": "Gleichverteilt",
+   "n": 1000,
+   "baeume": 1000,
+   "seed": 28180414,
+   "lmax": 10,
+   "wmax": 1,
+   "ohne_gemeinsam": 945,
+   "anteil": 0.945,
+   "anteil_se": 0.007209368904418752,
+   "mz_ungleich": 0,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 6.23,
+   "abstand_se": 0.15664494130880077,
+   "abstand_median": 5,
+   "abstand_q90": 13,
+   "abstand_max": 36,
+   "durchmesser_mittel": 557.609,
+   "durchmesser_se": 2.90240487752365,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 47
+   }
+  },
+  {
+   "modell": "Gleichverteilt",
+   "n": 1000,
+   "baeume": 1000,
+   "seed": 28180540,
+   "lmax": 1,
+   "wmax": 10,
+   "ohne_gemeinsam": 903,
+   "anteil": 0.903,
+   "anteil_se": 0.009359006357514668,
+   "mz_ungleich": 161,
+   "mzw_ungleich": 0,
+   "abstand_mittel": 5.635,
+   "abstand_se": 0.1526009897152114,
+   "abstand_median": 4,
+   "abstand_q90": 12,
+   "abstand_max": 31,
+   "durchmesser_mittel": 100.211,
+   "durchmesser_se": 0.49099037724842487,
+   "pruefung": {
+    "baeume": 50,
+    "ohne_gemeinsam": 45
+   }
+  }
+ ],
+ "zerlegung": [
+  {
+   "modell": "Gleichverteilt",
+   "n": 100,
+   "baeume": 2000,
+   "ebenen_mittel": 6.793,
+   "ebenen_se": 0.00906181870703335,
+   "ebenen_max": 7,
+   "schranke_ebenen": 7,
+   "leicht_mittel": 2.83,
+   "leicht_se": 0.010373225241020773,
+   "leicht_max": 4,
+   "schranke_leicht": 6,
+   "verstoesse": 0
+  },
+  {
+   "modell": "Gleichverteilt",
+   "n": 1000,
+   "baeume": 300,
+   "ebenen_mittel": 9.93,
+   "ebenen_se": 0.014755532945588961,
+   "ebenen_max": 10,
+   "schranke_ebenen": 10,
+   "leicht_mittel": 4.573333333333333,
+   "leicht_se": 0.030489625164319762,
+   "leicht_max": 6,
+   "schranke_leicht": 9,
+   "verstoesse": 0
+  },
+  {
+   "modell": "Gleichverteilt",
+   "n": 3000,
+   "baeume": 100,
+   "ebenen_mittel": 11.41,
+   "ebenen_se": 0.04943110704237104,
+   "ebenen_max": 12,
+   "schranke_ebenen": 12,
+   "leicht_mittel": 5.34,
+   "leicht_se": 0.04968588198559898,
+   "leicht_max": 6,
+   "schranke_leicht": 11,
+   "verstoesse": 0
+  },
+  {
+   "modell": "Gleichverteilt",
+   "n": 10000,
+   "baeume": 40,
+   "ebenen_mittel": 13.0,
+   "ebenen_se": 0.0,
+   "ebenen_max": 13,
+   "schranke_ebenen": 14,
+   "leicht_mittel": 6.525,
+   "leicht_se": 0.09464847243000456,
+   "leicht_max": 8,
+   "schranke_leicht": 13,
+   "verstoesse": 0
+  },
+  {
+   "modell": "Rekursiv",
+   "n": 100,
+   "baeume": 2000,
+   "ebenen_mittel": 6.2215,
+   "ebenen_se": 0.009760456354808779,
+   "ebenen_max": 7,
+   "schranke_ebenen": 7,
+   "leicht_mittel": 3.0395,
+   "leicht_se": 0.007176045067542825,
+   "leicht_max": 4,
+   "schranke_leicht": 6,
+   "verstoesse": 0
+  },
+  {
+   "modell": "Rekursiv",
+   "n": 1000,
+   "baeume": 300,
+   "ebenen_mittel": 9.03,
+   "ebenen_se": 0.021825802695941907,
+   "ebenen_max": 10,
+   "schranke_ebenen": 10,
+   "leicht_mittel": 4.86,
+   "leicht_se": 0.02588888011699955,
+   "leicht_max": 6,
+   "schranke_leicht": 9,
+   "verstoesse": 0
+  },
+  {
+   "modell": "Rekursiv",
+   "n": 3000,
+   "baeume": 100,
+   "ebenen_mittel": 10.27,
+   "ebenen_se": 0.0489382212074519,
+   "ebenen_max": 11,
+   "schranke_ebenen": 12,
+   "leicht_mittel": 5.71,
+   "leicht_se": 0.04983812179284432,
+   "leicht_max": 7,
+   "schranke_leicht": 11,
+   "verstoesse": 0
+  },
+  {
+   "modell": "Rekursiv",
+   "n": 10000,
+   "baeume": 40,
+   "ebenen_mittel": 11.9,
+   "ebenen_se": 0.06979824404521127,
+   "ebenen_max": 13,
+   "schranke_ebenen": 14,
+   "leicht_mittel": 6.675,
+   "leicht_se": 0.08310867152139591,
+   "leicht_max": 8,
+   "schranke_leicht": 13,
+   "verstoesse": 0
+  },
+  {
+   "modell": "Pfadnah",
+   "n": 100,
+   "baeume": 2000,
+   "ebenen_mittel": 6.9775,
+   "ebenen_se": 0.003316982994845474,
+   "ebenen_max": 7,
+   "schranke_ebenen": 7,
+   "leicht_mittel": 2.0315,
+   "leicht_se": 0.011327755029881629,
+   "leicht_max": 4,
+   "schranke_leicht": 6,
+   "verstoesse": 0
+  },
+  {
+   "modell": "Pfadnah",
+   "n": 1000,
+   "baeume": 300,
+   "ebenen_mittel": 9.986666666666666,
+   "ebenen_se": 0.006633137535414968,
+   "ebenen_max": 10,
+   "schranke_ebenen": 10,
+   "leicht_mittel": 3.9633333333333334,
+   "leicht_se": 0.026416749751055384,
+   "leicht_max": 5,
+   "schranke_leicht": 9,
+   "verstoesse": 0
+  },
+  {
+   "modell": "Pfadnah",
+   "n": 3000,
+   "baeume": 100,
+   "ebenen_mittel": 11.52,
+   "ebenen_se": 0.05021167315686782,
+   "ebenen_max": 12,
+   "schranke_ebenen": 12,
+   "leicht_mittel": 5.06,
+   "leicht_se": 0.056532818751231534,
+   "leicht_max": 6,
+   "schranke_leicht": 11,
+   "verstoesse": 0
+  },
+  {
+   "modell": "Pfadnah",
+   "n": 10000,
+   "baeume": 40,
+   "ebenen_mittel": 13.0,
+   "ebenen_se": 0.0,
+   "ebenen_max": 13,
+   "schranke_ebenen": 14,
+   "leicht_mittel": 6.1,
+   "leicht_se": 0.06979824404521127,
+   "leicht_max": 7,
+   "schranke_leicht": 13,
+   "verstoesse": 0
+  },
+  {
+   "modell": "Sternnah",
+   "n": 100,
+   "baeume": 2000,
+   "ebenen_mittel": 3.1415,
+   "ebenen_se": 0.007795464041980753,
+   "ebenen_max": 4,
+   "schranke_ebenen": 7,
+   "leicht_mittel": 1.185,
+   "leicht_se": 0.008684769001320827,
+   "leicht_max": 2,
+   "schranke_leicht": 6,
+   "verstoesse": 0
+  },
+  {
+   "modell": "Sternnah",
+   "n": 1000,
+   "baeume": 300,
+   "ebenen_mittel": 3.9,
+   "ebenen_se": 0.018590224112499405,
+   "ebenen_max": 5,
+   "schranke_ebenen": 10,
+   "leicht_mittel": 1.9966666666666666,
+   "leicht_se": 0.003333333333333333,
+   "leicht_max": 2,
+   "schranke_leicht": 9,
+   "verstoesse": 0
+  },
+  {
+   "modell": "Sternnah",
+   "n": 3000,
+   "baeume": 100,
+   "ebenen_mittel": 4.03,
+   "ebenen_se": 0.01714466079977653,
+   "ebenen_max": 5,
+   "schranke_ebenen": 12,
+   "leicht_mittel": 2.0,
+   "leicht_se": 0.0,
+   "leicht_max": 2,
+   "schranke_leicht": 11,
+   "verstoesse": 0
+  },
+  {
+   "modell": "Sternnah",
+   "n": 10000,
+   "baeume": 40,
+   "ebenen_mittel": 4.125,
+   "ebenen_se": 0.05295740910852021,
+   "ebenen_max": 5,
+   "schranke_ebenen": 14,
+   "leicht_mittel": 2.0,
+   "leicht_se": 0.0,
+   "leicht_max": 2,
+   "schranke_leicht": 13,
+   "verstoesse": 0
+  }
+ ],
+ "zeit_linear": [
+  {
+   "n": 50,
+   "laeufe": 5,
+   "ziel_gleich": true,
+   "linear_s": 7.439999899361283e-05,
+   "python_s": 0.000530099991010502,
+   "scipy_s": 0.0002663000050233677,
+   "linear_s_alle": [
+    0.00012660000356845558,
+    8.880000677891076e-05,
+    7.439999899361283e-05,
+    7.2900002123788e-05,
+    7.160000677686185e-05
+   ],
+   "python_s_alle": [
+    0.0007516999903600663,
+    0.0005288000102154911,
+    0.0005444999987957999,
+    0.000526999996509403,
+    0.000530099991010502
+   ],
+   "scipy_s_alle": [
+    0.2874130999989575,
+    0.00026679999427869916,
+    0.0002663000050233677,
+    0.00022430000535678118,
+    0.00020640000002458692
+   ]
+  },
+  {
+   "n": 100,
+   "laeufe": 5,
+   "ziel_gleich": true,
+   "linear_s": 0.00014590000500902534,
+   "python_s": 0.0021185000077821314,
+   "scipy_s": 0.0005402000097092241,
+   "linear_s_alle": [
+    0.00014590000500902534,
+    0.0001331999956164509,
+    0.00013299999409355223,
+    0.00022590000298805535,
+    0.00021569999807979912
+   ],
+   "python_s_alle": [
+    0.0021185000077821314,
+    0.0020557999960146844,
+    0.0020770999981323257,
+    0.0030537999991793185,
+    0.0030232999997679144
+   ],
+   "scipy_s_alle": [
+    0.0005369999998947605,
+    0.00042559999565128237,
+    0.0005402000097092241,
+    0.0006713999900966883,
+    0.0006083999905968085
+   ]
+  },
+  {
+   "n": 200,
+   "laeufe": 5,
+   "ziel_gleich": true,
+   "linear_s": 0.000367600005120039,
+   "python_s": 0.009345999991637655,
+   "scipy_s": 0.0016166999994311482,
+   "linear_s_alle": [
+    0.0003693999897222966,
+    0.000367600005120039,
+    0.00039960000140126795,
+    0.0003462000022409484,
+    0.00024850000045262277
+   ],
+   "python_s_alle": [
+    0.01184849999845028,
+    0.012022199996863492,
+    0.009065399994142354,
+    0.009345999991637655,
+    0.008051199998590164
+   ],
+   "scipy_s_alle": [
+    0.0019272000063210726,
+    0.0023566000018035993,
+    0.0016166999994311482,
+    0.0015257000050041825,
+    0.0015669999993406236
+   ]
+  },
+  {
+   "n": 500,
+   "laeufe": 5,
+   "ziel_gleich": true,
+   "linear_s": 0.0007905000093160197,
+   "python_s": 0.05680870001378935,
+   "scipy_s": 0.00884579999546986,
+   "linear_s_alle": [
+    0.0010557000059634447,
+    0.0007617999945068732,
+    0.0007027999963611364,
+    0.0007905000093160197,
+    0.0009916999988490716
+   ],
+   "python_s_alle": [
+    0.056460099993273616,
+    0.05888080000295304,
+    0.05333819999941625,
+    0.05680870001378935,
+    0.06056320000789128
+   ],
+   "scipy_s_alle": [
+    0.009220400010235608,
+    0.008677499994519167,
+    0.00884579999546986,
+    0.01031360001070425,
+    0.007960999995702878
+   ]
+  },
+  {
+   "n": 1000,
+   "laeufe": 5,
+   "ziel_gleich": true,
+   "linear_s": 0.0013942999939899892,
+   "python_s": 0.23961259999487083,
+   "scipy_s": 0.04990150000958238,
+   "linear_s_alle": [
+    0.001444600013201125,
+    0.0013942999939899892,
+    0.0014159999991534278,
+    0.0013657999952556565,
+    0.001357300003292039
+   ],
+   "python_s_alle": [
+    0.23702120000962168,
+    0.24025619999156334,
+    0.23640719999093562,
+    0.24653040000703186,
+    0.23961259999487083
+   ],
+   "scipy_s_alle": [
+    0.04990150000958238,
+    0.05342399999790359,
+    0.04603040000074543,
+    0.04554459999781102,
+    0.05691139999544248
+   ]
+  },
+  {
+   "n": 2000,
+   "laeufe": 5,
+   "ziel_gleich": true,
+   "linear_s": 0.0028684999997494742,
+   "python_s": 1.069769499998074,
+   "scipy_s": 0.24265439998998772,
+   "linear_s_alle": [
+    0.002856199993402697,
+    0.0027926000038860366,
+    0.004555000006803311,
+    0.002928999994765036,
+    0.0028684999997494742
+   ],
+   "python_s_alle": [
+    1.027675300007104,
+    1.0442752999952063,
+    1.074927800000296,
+    1.0734393000020646,
+    1.069769499998074
+   ],
+   "scipy_s_alle": [
+    0.2481273000012152,
+    0.24265439998998772,
+    0.247451799994451,
+    0.2340074999956414,
+    0.22694049999699928
+   ]
+  }
+ ],
+ "zeit_loeser": [
+  {
+   "n": 50,
+   "laeufe": 5,
+   "zeitlimit": 30.0,
+   "mip_limit": 0,
+   "ziel_gleich": true,
+   "lp_ds_s": 0.023704100007307716,
+   "lp_ipm_s": 0.03562779999629129,
+   "mip_s": 0.058767700000316836,
+   "lp_ds_s_alle": [
+    0.021005800008424558,
+    0.02952039999945555,
+    0.0292224000004353,
+    0.023704100007307716,
+    0.014680199994472787
+   ],
+   "lp_ipm_s_alle": [
+    0.0365864000050351,
+    0.03265799999644514,
+    0.03307390000554733,
+    0.0373836999933701,
+    0.03562779999629129
+   ],
+   "mip_s_alle": [
+    0.07442140000057407,
+    0.06430389999877661,
+    0.051192500002798624,
+    0.058767700000316836,
+    0.04973870000685565
+   ]
+  },
+  {
+   "n": 100,
+   "laeufe": 5,
+   "zeitlimit": 30.0,
+   "mip_limit": 0,
+   "ziel_gleich": true,
+   "lp_ds_s": 0.12133670000184793,
+   "lp_ipm_s": 0.2245835000067018,
+   "mip_s": 0.6227412000007462,
+   "lp_ds_s_alle": [
+    0.0911498999921605,
+    0.1235207999998238,
+    0.19649919999937993,
+    0.12133670000184793,
+    0.11754690000088885
+   ],
+   "lp_ipm_s_alle": [
+    0.14972659999330062,
+    0.2245835000067018,
+    0.29514580000250135,
+    0.21904880000511184,
+    0.36753450000833254
+   ],
+   "mip_s_alle": [
+    0.6656182000006083,
+    0.6227412000007462,
+    0.6234218000026885,
+    0.5685499999963213,
+    0.6025213999964762
+   ]
+  },
+  {
+   "n": 150,
+   "laeufe": 3,
+   "zeitlimit": 30.0,
+   "mip_limit": 0,
+   "ziel_gleich": true,
+   "lp_ds_s": 0.2630585000006249,
+   "lp_ipm_s": 0.4997352000063984,
+   "mip_s": 3.4926875999954063,
+   "lp_ds_s_alle": [
+    0.2622842999990098,
+    0.2630585000006249,
+    0.3230567999999039
+   ],
+   "lp_ipm_s_alle": [
+    0.5235549000062747,
+    0.4997352000063984,
+    0.4123442999989493
+   ],
+   "mip_s_alle": [
+    3.454243200001656,
+    3.5072588000039104,
+    3.4926875999954063
+   ]
+  },
+  {
+   "n": 300,
+   "laeufe": 2,
+   "zeitlimit": 30.0,
+   "mip_limit": 0,
+   "ziel_gleich": true,
+   "lp_ds_s": 2.9855935999948997,
+   "lp_ipm_s": 3.7299592999988818,
+   "mip_s": 7.837103899997601,
+   "lp_ds_s_alle": [
+    2.645579499992891,
+    3.325607699996908
+   ],
+   "lp_ipm_s_alle": [
+    2.49343719999888,
+    4.966481399998884
+   ],
+   "mip_s_alle": [
+    7.441408500002581,
+    8.232799299992621
+   ]
+  }
+ ]
+}
