@@ -53,6 +53,12 @@ def test_readme_zahl_der_baeume_je_zelle():
     assert [z[n]["baeume"] for n in C.ANTEIL_N] == [10000, 5000, 1000, 300]
     for text in ("10.000 Bäume", "5.000)", "1.000)", "300)"):
         assert text in README
+    # Baumzahl je Zelle steht in jeder Modellzeile (nicht nur bei gleichverteilt) und ist in allen vier Modellen gleich
+    for modell in AU.MODELLE:
+        zeile = next(line for line in README.splitlines() if line.startswith(f"| {modell.lower()} |") or (modell == "Gleichverteilt" and "Zufallsbäumen, gleichverteilt" in line))
+        for n, baeume in zip(C.ANTEIL_N, (10000, 5000, 1000, 300)):
+            assert zelle(modell, n)["baeume"] == baeume
+            assert f"n = {Z(n)}: {Z(zelle(modell, n)['anteil'], 3)} (SE {Z(zelle(modell, n)['anteil_se'], 3)}, {Z(baeume)}" in zeile, (modell, n)
 
 
 def test_readme_laengen_und_bedarfe_varianten():
@@ -96,9 +102,10 @@ def test_readme_zeiten_sind_aus_der_tabelle_gelesen():
     lin = {r["n"]: r for r in T["zeit_linear"]}
     loe = {r["n"]: r for r in T["zeit_loeser"]}
     r = {**lin[100], **loe[100]}
-    erwartet = (f"linear {ev.sek(r['linear_s'])}, Alle-Paare in Python {ev.sek(r['python_s'])} (das {Z(r['python_s'] / r['linear_s'])}-Fache), "
+    erwartet = (f"linear {ev.sek(r['linear_s'])}, Alle-Paare in Python {ev.sek(r['python_s'])} (das {Z(r['python_s'] / r['linear_s'])}-Fache; Verhältnis der ungerundeten Mediane {Z(r['python_s'] / r['linear_s'], 1)}), "
                 f"Alle-Paare mit scipy {ev.sek(r['scipy_s'])}, LP (Simplex) {ev.sek(r['lp_ds_s'])}, LP (Innere Punkte) {ev.sek(r['lp_ipm_s'])}, Standard-MIP {ev.sek(r['mip_s'])}.")
     assert erwartet in README
+    assert "gleichverteilte Bäume, Kantenlängen und Bedarfe zufällig 1 bis 10" in README and ev.zeit_instanz.__doc__ and "Längen und Bedarfen 1 bis 10" in ev.zeit_instanz.__doc__
     for n, wort in ((50, "7-Fache"), (500, "72-Fache"), (2000, "373-Fache")):
         assert f"{Z(lin[n]['python_s'] / lin[n]['linear_s'])}-Fache" == wort and f"n = {Z(n)} das {wort}" in README
     assert f"{ev.sek(lin[2000]['python_s'])} gegen {ev.sek(lin[2000]['linear_s'])}" in README

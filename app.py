@@ -71,14 +71,25 @@ st.markdown(
     """
 Ein **Baumnetz** (hier ein erfundenes Fernwärme-Stichnetz ohne Ring) hat nicht eine Mitte, sondern drei Arten von Mitte: das **Zentrum** (kürzeste längste Leitung),
 den **Median** (kleinste Summe aus Bedarf mal Leitungsweg) und das **Zentroid** (nach dem Entfernen ist jede Restgruppe höchstens halb so groß). Alle drei findet man in
-zwei bis drei Durchläufen durch den Baum. Bei **gleichen Bedarfen sind Median und Zentroid immer derselbe Knoten**; nur das Zentrum kann woanders liegen. Die Demo zählt,
+zwei bis drei Durchläufen durch den Baum. Bei **gleichen Bedarfen sind Median und Zentroid immer dieselbe Stelle** (ein Knoten, bei Gleichstand zwei benachbarte); nur das Zentrum kann woanders liegen. Die Demo zählt,
 wie oft das geschieht, und zeigt, wo die Erwartung „drei verschiedene Knoten“ falsch ist. Welche Mitte gemeint ist, bestimmt das Kriterium.
 
-Alle Daten sind erfunden; das Stichnetz ist ein Anwendungsbeispiel für die „beste Lage der Zentrale“, keine Aussage über echte Netze und keine Beratung. Weiter unten:
+Alle Daten sind erfunden; das Stichnetz ist ein Anwendungsbeispiel für die „beste Lage der Zentrale“, keine Aussage über echte Netze und keine Beratung. Eine Kurzfassung ohne Formeln öffnet „💬 In einfachen Worten“. Weiter unten:
 die **🔬 Experimente** (Anteile, Was hängt woran, Zeit, zwei Standorte, Zerlegungen), **🚧 Wo die Annahmen enden**, **⚠️ Annahmen, Grenzen und bekannte Probleme** und
 **📐 Mathematische Formulierung**.
 """
 )
+
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/baum-zentrum-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Ein Baumnetz, hier ein erfundenes Fernwärmenetz ohne Ring, hat nicht eine Mitte, sondern drei. Das Zentrum ist die Stelle, von der aus das am weitesten entfernte Haus am nächsten liegt. Der Median ist die Stelle mit der kleinsten Summe aus Bedarf mal Leitungsweg. Das Zentroid ist die Stelle, nach deren Herausnehmen kein Teilnetz mehr als halb so viele Häuser hat wie das ganze Netz. Brauchen alle Häuser gleich viel, sind Median und Zentroid dieselbe Stelle; nur das Zentrum kann woanders liegen. Wie oft das bei zufällig gebauten Netzen geschieht, hängt davon ab, nach welcher Regel sie zufällig gebaut werden. Alle Daten sind erfunden; es ist ein Anwendungsbeispiel, keine Beratung.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/baum-zentrum-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
 
 with st.expander("So funktioniert die Suche nach der Mitte", expanded=True):
     st.markdown(
@@ -236,7 +247,7 @@ st.markdown("---")
 # --- Experiment: p = 2 ----------------------------------------------------------------------------------------------------------------------
 
 st.subheader("🔬 Gegenfall: zwei Standorte sind keine Fortsetzung des Medians")
-st.caption("Der 1-Median ist in Linearzeit bestimmt; für p ≥ 2 Standorte (p-Median) trägt das nicht: das beste Paar muss keinen 1-Median enthalten. Aufzählung aller Paare, n ≤ 14.")
+st.caption("Der 1-Median ist in Linearzeit bestimmt; für zwei Standorte (p = 2) reicht das nicht: das beste Paar muss keinen 1-Median enthalten. Geprüft durch Aufzählung aller Paare, n ≤ 14; für p > 2 ist das hier nicht geprüft.")
 wahl = st.radio("Netz", ["Pfad mit 6 Knoten (Handbeispiel)", "Das Netz der Seitenleiste (nur n ≤ 14)"], key="p2_netz", horizontal=True)
 if wahl.startswith("Pfad"):
     pfad_inst = EV.Instanz("Pfad", 6, tuple((i, i + 1, 1) for i in range(5)), tuple([1] * 6), tuple(f"{i + 1}." for i in range(6)), 5, 0)
@@ -288,6 +299,28 @@ with st.expander("⚠️ Annahmen, Grenzen und bekannte Probleme"):
     st.markdown(EV.annahmen_markdown())
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/baum-zentrum-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben ist ein Baum mit Kantenlängen und Knotenbedarfen, gesucht sind seine Mitten: Zentrum, Median und Zentroid.
+
+| Symbol | Bedeutung |
+|---|---|
+| $V$, $n$ | Knotenmenge des Baums, $|V| = n$ |
+| $\ell_e$ | Länge der Kante $e$ (ganzzahlig, größer als null) |
+| $w_v$, $W$ | Bedarf des Knotens $v$ (nicht negativ) und Gesamtbedarf $W = \sum_v w_v$ (größer als null) |
+| $d(u,v)$ | Abstand: Summe der Längen auf dem eindeutigen Weg von $u$ nach $v$ |
+| $\operatorname{ecc}(v)$, $Z$ | Exzentrizität (größter Abstand von $v$ zu einem Knoten) und Zentrum (Knoten mit kleinster Exzentrizität) |
+| $a$, $b$, $D$ | Enden eines längsten Wegs und Durchmesser $D = d(a,b)$ |
+| $r_{\mathrm{abs}}$ | Radius des absoluten Zentrums (ein Punkt darf auf einer Kante liegen) |
+| $S(v)$, $M$ | Abstandssumme von $v$ und Median (Knoten mit kleinster Abstandssumme) |
+| $W_c$ | Gesamtbedarf der Seite von $c$, wenn die Kante $(a,c)$ entfernt wird |
+| $x_j$, $y_{ij}$, $p$ | Standort $j$ gewählt (0 oder 1), Anteil von $i$ bei $j$, Zahl der Standorte |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/baum-zentrum-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
 **Gegeben:** ein Baum mit Knotenmenge $V$ ($|V| = n$), Kantenlängen $\ell_e > 0$ (ganzzahlig), Knotengewichten (Bedarfen) $w_v \ge 0$ mit $W = \sum_v w_v > 0$.
@@ -322,7 +355,7 @@ $$\min \sum_{i,j} w_i \, d(i,j)\, y_{ij}$$
 
 $$\sum_j y_{ij} = 1 \;\; \forall i, \qquad y_{ij} \le x_j \;\; \forall i,j, \qquad \sum_j x_j = p$$
 
-Für $p = 1$ ist die LP-Relaxation ($x_j \in [0,1]$) ganzzahlig; für $p \ge 2$ enthält das beste Paar nicht notwendig einen 1-Median.
+Für $p = 1$ ist die LP-Relaxation ($x_j \in [0,1]$) ganzzahlig; für $p = 2$ enthält das beste Paar nicht notwendig einen 1-Median (geprüft durch Aufzählung für $n \le 14$; für $p > 2$ hier nicht geprüft).
 
 **Zerlegungen:** Ebenen der Zentroid-Zerlegung $\le \lfloor \log_2 n \rfloor + 1$; leichte Kanten auf einem Wurzelweg bei Heavy-Light $\le \lfloor \log_2 n \rfloor$.
 

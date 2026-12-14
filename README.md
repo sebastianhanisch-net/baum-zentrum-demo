@@ -11,8 +11,8 @@ Leitung), der **Median** (kleinste Summe aus Bedarf mal Leitungsweg) oder das **
 Auf einem Baum gibt es zu jedem Knotenpaar genau einen Weg, und alle drei Mitten lassen sich in zwei bis drei Durchläufen durch den Baum bestimmen. Man erwartet oft, dass sie
 verschiedene Knoten sind. Die Kernfrage der Demo: **Wann sind Zentrum, Median und Zentroid derselbe Knoten, und wie oft ist das bei Zufallsbäumen nicht so?**
 
-**Kernbotschaft (gemessen, siehe Befunde):** Bei gleichen Bedarfen sind Median und Zentroid immer derselbe Knoten (kein Gegenbeispiel in 89.447 gezählten Bäumen, dazu der Beweis über die
-Schrittformel). Nur das Zentrum kann woanders liegen, und wie oft das geschieht, hängt vom Baummodell ab: bei sternnahen Bäumen selten, bei pfadnahen und gleichverteilten Bäumen mit
+**Kernbotschaft (gemessen, siehe Befunde):** Bei gleichen Bedarfen sind Median und Zentroid immer dieselbe Stelle, also derselbe Knoten oder bei Gleichstand dieselben zwei benachbarten Knoten (kein Gegenbeispiel in 89.447
+gezählten Bäumen, dazu der Beweis über die Schrittformel). Nur das Zentrum kann woanders liegen, und wie oft das geschieht, hängt vom Baummodell ab: bei sternnahen Bäumen selten, bei pfadnahen und gleichverteilten Bäumen mit
 100 Knoten in der Mehrzahl der Fälle.
 
 ## Modell
@@ -46,7 +46,8 @@ Die App zeigt auf einer Seite: die drei Mitten des eingestellten Netzes mit Kern
 
 ## Befunde (gemessen, keine Behauptungen)
 
-Alle Zahlen stehen in `tests/test_claims.py` und werden dort aus `bzt_tables.json` oder durch Neu-Rechnen belegt. Zählweise: Anteile zählen beschriftete Zufallsbäume des genannten Modells;
+Die Zahlen der Tabelle stehen in `tests/test_claims.py` und werden dort aus `bzt_tables.json` oder durch Neu-Rechnen belegt. Nicht durch Tests belegt sind die vorläufigen Planungswerte und die Nachrechnungen
+mit anderen Zufalls-Seeds im Abschnitt „Befunde und Korrekturen“ sowie die Nachrechnung 0,45 bis 0,46 in der Zeile „Zwei Standorte“. Zählweise: Anteile zählen beschriftete Zufallsbäume des genannten Modells;
 Bedarfe und Längen 1, wenn nicht anders genannt; SE ist der Standardfehler √(p(1 − p)/N).
 
 | Frage | Befund |
@@ -54,13 +55,13 @@ Bedarfe und Längen 1, wenn nicht anders genannt; SE ist der Standardfehler √(
 | Median ungleich Zentroid (Knotenzahl) bei Bedarfen 1? | In 0 von 89.447 gezählten Bäumen (davon 18.247 beschriftete Bäume mit 3 bis 7 Knoten vollständig aufgezählt: 3 + 16 + 125 + 1.296 + 16.807). Das ist der Satz, kein Zufall. |
 | Zentrum und Zentroid ohne gemeinsamen Knoten, vollständig aufgezählt | Bis n = 6 nie (in 3, 16, 125 und 1.296 Bäumen). Bei n = 7 in genau 840 von 16.807 beschrifteten Bäumen (0,050): 7!/3! = 840 Beschriftungen einer von 11 unbeschrifteten Formen. |
 | Dasselbe bei Zufallsbäumen, gleichverteilt | n = 10: 0,057 (SE 0,002, 10.000 Bäume); n = 100: 0,697 (SE 0,006, 5.000); n = 1.000: 0,909 (SE 0,009, 1.000); n = 3.000: 0,967 (SE 0,010, 300). |
-| rekursiv | n = 10: 0,052 (SE 0,002); n = 100: 0,342 (SE 0,007); n = 1.000: 0,456 (SE 0,016); n = 3.000: 0,423 (SE 0,029). |
-| pfadnah | n = 10: 0,004 (SE 0,001); n = 100: 0,848 (SE 0,005); n = 1.000: 0,941 (SE 0,007); n = 3.000: 0,940 (SE 0,014). |
-| sternnah | n = 10: 0,022 (SE 0,001); n = 100: 0,030 (SE 0,002); n = 1.000: 0,028 (SE 0,005); n = 3.000: 0,030 (SE 0,010). |
+| rekursiv | n = 10: 0,052 (SE 0,002, 10.000 Bäume); n = 100: 0,342 (SE 0,007, 5.000); n = 1.000: 0,456 (SE 0,016, 1.000); n = 3.000: 0,423 (SE 0,029, 300). |
+| pfadnah | n = 10: 0,004 (SE 0,001, 10.000 Bäume); n = 100: 0,848 (SE 0,005, 5.000); n = 1.000: 0,941 (SE 0,007, 1.000); n = 3.000: 0,940 (SE 0,014, 300). |
+| sternnah | n = 10: 0,022 (SE 0,001, 10.000 Bäume); n = 100: 0,030 (SE 0,002, 5.000); n = 1.000: 0,028 (SE 0,005, 1.000); n = 3.000: 0,030 (SE 0,010, 300). |
 | Längen 1 bis 10 statt 1 (gleichverteilt) | n = 100: 0,784 (SE 0,006, 5.000 Bäume); n = 1.000: 0,945 (SE 0,007, 1.000 Bäume). |
 | Bedarfe 1 bis 10 (gleichverteilt) | Median ungleich Zentroid nach Knotenzahl: n = 100 in 1.438 von 5.000 Bäumen (0,288); n = 1.000 in 161 von 1.000 (0,161). Median ungleich gewichtetes Zentroid: in 0 dieser Bäume. |
 | Stichnetz, n = 12 (Handbeispiel) | Zentrum P3 (größter Abstand 3), Median und Zentroid P1 (Abstandssumme 21, größte Restkomponente 5 von 12), zwei Kanten auseinander. Mit Bedarf 8 an P6: Median P4 (Summe 47), Zentrum und Zentroid nach Knotenzahl bleiben. Mit Länge 10 an P2–P3: Zentrum bleibt P3 (Radius 12 statt 3), Median bleibt P1 (Summe 57 statt 21). |
-| Zeit, Median über 5 Läufe, n = 100 | linear 146 µs, Alle-Paare in Python 2,1 ms (das 15-Fache), Alle-Paare mit scipy 540 µs, LP (Simplex) 121 ms, LP (Innere Punkte) 225 ms, Standard-MIP 623 ms. Jeder zu Ende gerechnete Lauf hat den Zielwert des linearen Verfahrens. |
+| Zeit, Median über 5 Läufe, n = 100 (gleichverteilte Bäume, Kantenlängen und Bedarfe zufällig 1 bis 10, Wanduhrzeit von der Kantenliste bis zum Zielwert) | linear 146 µs, Alle-Paare in Python 2,1 ms (das 15-Fache; Verhältnis der ungerundeten Mediane 14,5), Alle-Paare mit scipy 540 µs, LP (Simplex) 121 ms, LP (Innere Punkte) 225 ms, Standard-MIP 623 ms. Jeder zu Ende gerechnete Lauf hat den Zielwert des linearen Verfahrens. |
 | Zeit, größeres n | Alle-Paare in Python ÷ linear: n = 50 das 7-Fache, n = 500 das 72-Fache, n = 2.000 das 373-Fache (1,1 s gegen 2,9 ms). Standard-MIP: 59 ms (n = 50), 3,5 s (n = 150, 3 Läufe), 7,8 s (n = 300, 2 Läufe), in keinem Lauf das Zeitlimit von 30 s. |
 | Zwei Standorte | Pfad mit 6 Knoten: 1-Median ist der 3. oder 4. Knoten (Summe 9), das beste Paar ist der 2. und 5. Knoten (Summe 4). Unter 200 gleichverteilten Bäumen mit 9 Knoten enthält in 79 (0,395) kein bestes Paar einen 1-Median (Standardfehler rund 0,035; eine Nachrechnung mit 3.000 bis 20.000 Bäumen gab etwa 0,45 bis 0,46). |
 | Zerlegung, gleichverteilt | Ebenen der Zentroid-Zerlegung im Mittel 6,79 (n = 100), 9,93 (n = 1.000), 11,41 (n = 3.000), 13,00 (n = 10.000), Schranke ⌊log₂ n⌋ + 1 = 7, 10, 12, 14 nie überschritten; leichte Kanten (Heavy-Light, Wurzel Knoten 0) im Mittel 2,83, 4,57, 5,34, 6,53 gegen Schranke 6, 9, 11, 13. |
